@@ -1,0 +1,59 @@
+/* 
+  ===============================================
+  GLASS BUTTON EFFECT - FINAL VERSION
+  ===============================================
+  This is the approved glass button style.
+  DO NOT MODIFY without user permission.
+  
+  Source: UIverse.io by lenfear23
+  Date: 2026-01-18
+  ===============================================
+*/
+
+.glass-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    outline: none;
+    cursor: pointer;
+    /* width: 150px; height: 50px; <-- Removed to allow responsive sizing */
+    background-image: linear-gradient(to top, #D8D9DB 0%, #fff 80%, #FDFDFD 100%);
+    border-radius: 30px;
+    border: 1px solid #8F9092;
+    transition: all 0.2s ease;
+    font-family: inherit;
+    /* font-size: 14px; font-weight: 600; <-- Handled by Tailwind classes */
+    color: #606060;
+    text-shadow: 0 1px #fff;
+    position: relative;
+}
+
+.glass-button:hover {
+    box-shadow: 0 4px 3px 1px #FCFCFC, 0 6px 8px #D6D7D9, 0 -4px 4px #CECFD1, 0 -6px 4px #FEFEFE, inset 0 0 3px 3px #CECFD1;
+}
+
+.glass-button:active {
+    box-shadow: 0 4px 3px 1px #FCFCFC, 0 6px 8px #D6D7D9, 0 -4px 4px #CECFD1, 0 -6px 4px #FEFEFE, inset 0 0 5px 3px #999, inset 0 0 30px #aaa;
+}
+
+.glass-button:focus-visible {
+    box-shadow: 0 4px 3px 1px #FCFCFC, 0 6px 8px #D6D7D9, 0 -4px 4px #CECFD1, 0 -6px 4px #FEFEFE, inset 0 0 5px 3px #999, inset 0 0 30px #aaa;
+}
+
+/* 
+  ===============================================
+  USAGE NOTES:
+  ===============================================
+  
+  1. This style is applied to all elements with class "glass-button"
+  2. The GlassButton component uses this class
+  3. Width and height are controlled by Tailwind classes (e.g., h-9, px-4)
+  4. Font size and weight are controlled by Tailwind classes
+  5. The effect includes:
+     - Subtle gradient background
+     - Soft border
+     - Hover: Slight inset shadow (pressed-in look)
+     - Active: Stronger inset shadow (deeper pressed look)
+  
+  ===============================================
+*/
